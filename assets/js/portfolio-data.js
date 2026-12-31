@@ -21,7 +21,7 @@
       discipline: "UI/UX · SAAS · FINTECH · DESIGN SYSTEMS",
       tagline:
         "3.5+ years crafting SaaS, FinTech and design systems that convert. Based in New Jersey, USA & Ghaziabad, India — open to full-time & hybrid roles in 2026.",
-      portrait: "/assets/img/manav-portrait.webp",
+      portrait: "./assets/img/manav-portrait.webp",
       portraitAlt: "Portrait of Manav Tyagi wearing a navy suit and glasses",
       portraitCaption: "MANAV TYAGI • 2026",
       email: "contact@manavportfolio.in",
@@ -35,7 +35,7 @@
       certificates: { label: "manavportfolio.in/certificates", href: "https://manavportfolio.in/certificates" },
       linkedin: { label: "linkedin.com/in/manavtyagi0606", href: "https://www.linkedin.com/in/manavtyagi0606/" },
       github: { label: "@Manav9495", href: "https://github.com/Manav9495" },
-      pdf: "/assets/pdf/Manav_Tyagi_Portfolio.pdf",
+      pdf: "./assets/pdf/Manav_Tyagi_Portfolio.pdf",
       pdfName: "Manav_Tyagi_Portfolio.pdf",
       pages: 8,
       pageSize: "A4",
@@ -273,7 +273,7 @@
         "Problem framing, interaction architecture and verified business outcomes across enterprise, mobile, local AI and design-system products.",
       cases: [
         {
-          image: "/assets/img/ayushi-banner.webp",
+          image: "./assets/img/ayushi-banner.webp",
           imageAlt: "Ayushi Elevators enterprise redesign and CPQ configurator preview",
           category: "ENTERPRISE PLATFORM",
           badge: "+140% INQUIRIES",
@@ -287,7 +287,7 @@
           ],
         },
         {
-          image: "/assets/img/canopy-paws-banner.webp",
+          image: "./assets/img/canopy-paws-banner.webp",
           imageAlt: "Canopy Paws on-demand dog walking and live GPS telemetry app preview",
           category: "MOBILE & GEOLOCATION",
           badge: "LIVE GPS",
@@ -300,7 +300,7 @@
           ],
         },
         {
-          image: "/assets/img/manav-ai-banner.webp",
+          image: "./assets/img/manav-ai-banner.webp",
           imageAlt: "Manav A.I. 100% on-device private LLM workstation preview",
           category: "LOCAL AI ASSISTANT",
           badge: "100% PRIVATE",
@@ -314,7 +314,7 @@
           ],
         },
         {
-          image: "/assets/img/wallora-card-banner.webp",
+          image: "./assets/img/wallora-card-banner.webp",
           imageAlt: "Wallora Liquid Glass wallpaper gallery website and installable PWA preview",
           category: "WALLPAPER GALLERY",
           badge: "91 WALLPAPERS",

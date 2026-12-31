@@ -117,7 +117,7 @@ function printPdf({ chrome, url, outFile }) {
 
 async function main() {
   const meta = loadPortfolioMeta();
-  const outPdf = path.join(ROOT, meta.pdf.replace(/^\//, ""));
+  const outPdf = path.join(ROOT, meta.pdf.replace(/^\.?\//, ""));
   fs.mkdirSync(path.dirname(outPdf), { recursive: true });
 
   let chrome;

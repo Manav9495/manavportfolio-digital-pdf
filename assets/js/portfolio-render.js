@@ -19,7 +19,10 @@
 
   function safeHref(url) {
     var s = String(url == null ? "" : url).trim();
-    if (/^(https?:\/\/|mailto:|tel:|\/(?!\/))/i.test(s)) {
+    if (
+      /^(https?:\/\/|mailto:|tel:|\/(?!\/))/i.test(s) ||
+      (/^\.\//.test(s) && s.indexOf("..") === -1)
+    ) {
       return escapeHtml(s);
     }
     return "#";
