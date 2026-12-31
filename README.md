@@ -78,3 +78,7 @@ Mixed-license, source-available repository — not open source. Original portfol
 See [`LICENSES.md`](LICENSES.md), [`NOTICE`](NOTICE), [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md), and [`THIRD-PARTY-LICENSES.md`](THIRD-PARTY-LICENSES.md).
 
 Copyright © 2026 Manav Tyagi · https://manavportfolio.in · contact@manavportfolio.in
+
+---
+
+**Also available at:** `https://manavportfolio.in/portfolio-pdf/`
