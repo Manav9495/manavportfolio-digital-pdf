@@ -56,6 +56,7 @@ manavportfolio-digital-pdf/
 ├── assets/
 │   ├── css/                    # document.css (A4 print/preview), app.css, lightfall.css
 │   ├── img/                    # mp-logo.svg, favicon.ico, portrait, 4 featured banners
+│   ├── logo/                   # MP-digital-PDF-logo.png (navbar lockup)
 │   ├── js/                     # portfolio-data.js, portfolio-render.js, lightfall.js, app.js
 │   └── pdf/                    # Built Manav_Tyagi_Portfolio.pdf (download target)
 ├── scripts/
