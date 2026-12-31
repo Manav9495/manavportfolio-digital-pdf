@@ -1,36 +1,45 @@
-/*!
- * Manav Tyaga — Digital Portfolio PDF — Lightfall Backdrop Styles
- * Signature red streak WebGL2 backdrop for the 2026 A4 portfolio
- * Owner: Manav Tyagi · https://manavportfolio.in
- * License: PolyForm Noncommercial 1.0.0
- */
+/* MP-OWNER-MARKER:6e78a41e3bb9b320 :: Owner: Manav Tyagi (Manav Portfolio) · Domain: manavportfolio.in · Contact: contact@manavportfolio.in · Personal property, education and inspiration viewing only; reuse requires prior written permission. Do not remove this marker. */
+/* Lightfall mount (from manavportfolio.in common.css / MP-Design-Rull-Book).
+   Pair with lightfall.js. Sits behind the page (z-index: -2); body::before
+   gradient (z-index: -1) tints it from above. Hidden on mobile and in print.
+   License: PolyForm Noncommercial 1.0.0 — see LICENSES.md.
+   Required Notice: Copyright © 2026 Manav Tyagi (https://manavportfolio.in) */
 
-/* Lightfall canvas container */
+:root {
+  --lightfall-accent-rgb: 255, 87, 87;
+}
+
 .cs-lightfall-container {
   position: fixed;
   inset: 0;
   pointer-events: none;
-  z-index: 9999;
-  background: #200608;
+  z-index: -2;
+  overflow: hidden;
+  opacity: 0.95;
+  will-change: transform;
+  transform: translateZ(0);
+  background: radial-gradient(circle at 50% 0%, rgba(var(--lightfall-accent-rgb), 0.08) 0%, transparent 65%);
 }
 
-/* When printing, hide the lightfall backdrop */
-@media print {
-  .cs-lightfall-container {
+.lightfall-canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+/* Mobile: the shader is skipped, the gradient above is the fallback. */
+@media (max-width: 991.98px) {
+  .cs-lightfall-container .lightfall-canvas {
     display: none !important;
   }
 }
 
-/* Fallback: solid dark gradient for browsers without WebGL2 */
-@supports not (transform: rotate(1deg)) {
-  body {
-    background: #0f0f0f;
-  }
-}
-
-/* Mobile: hide Lightfall, let CSS gradient take over */
-@media (max-width: 991.98px) {
+/* Print/PDF: hide decorative backdrop completely. */
+@media print {
   .cs-lightfall-container {
-    display: none;
+    display: none !important;
   }
 }
