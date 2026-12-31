@@ -1,0 +1,36 @@
+/*!
+ * Manav Tyaga — Digital Portfolio PDF — Lightfall Backdrop Styles
+ * Signature red streak WebGL2 backdrop for the 2026 A4 portfolio
+ * Owner: Manav Tyagi · https://manavportfolio.in
+ * License: PolyForm Noncommercial 1.0.0
+ */
+
+/* Lightfall canvas container */
+.cs-lightfall-container {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9999;
+  background: #200608;
+}
+
+/* When printing, hide the lightfall backdrop */
+@media print {
+  .cs-lightfall-container {
+    display: none !important;
+  }
+}
+
+/* Fallback: solid dark gradient for browsers without WebGL2 */
+@supports not (transform: rotate(1deg)) {
+  body {
+    background: #0f0f0f;
+  }
+}
+
+/* Mobile: hide Lightfall, let CSS gradient take over */
+@media (max-width: 991.98px) {
+  .cs-lightfall-container {
+    display: none;
+  }
+}

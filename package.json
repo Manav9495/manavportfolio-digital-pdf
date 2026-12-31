@@ -1,0 +1,11 @@
+{
+  "name": "manavportfolio-digital-pdf",
+  "description": "8-page A4 Digital Portfolio PDF for Manav Tyagi, UI/UX Designer",
+  "version": "2026.12.31",
+  "private": true,
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "serve": "node scripts/serve.mjs",
+    "build": "node scripts/build-pdf.mjs"
+  }
+}

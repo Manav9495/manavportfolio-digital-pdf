@@ -1,0 +1,23 @@
+ManavPortfolio Digital PDF (manavportfolio-digital-pdf)
+Copyright (c) 2026 Manav Tyagi · manavportfolio.in · contact@manavportfolio.in
+
+Required Notice: Copyright © 2026 Manav Tyagi (https://manavportfolio.in)
+
+This repository is mixed-license and source-available. It is not open source.
+Original portfolio layout, copy, PDF exports, branding, and curation are
+licensed under the ManavPortfolio Proprietary License (see LICENSE). Original
+scripts and utility code (including scripts/verify-ownership.py and the
+Lightfall WebGL2 backdrop copied from the MP Design Rule Book) carry PolyForm
+Noncommercial 1.0.0 where specified. Original AI rules and documentation
+(AGENTS.md, RULE-BOOK.md) carry CC BY-NC 4.0.
+
+The portfolio favicon (assets/img/favicon.ico) is redistributed unmodified
+under CC BY-NC-ND 4.0. Ayushi Elevators (assets/img/ayushi-banner.webp and
+case study content) is excluded from the ManavPortfolio licensing map and
+remains under its existing terms, unchanged.
+
+Third-party skills bundled under skills/ (synced from
+https://github.com/Manav9495/MP-Design-Rull-Book @ 95bde24) keep their
+respective upstream licenses. No third-party runtime libraries or font files
+are bundled in assets/. See LICENSES.md, THIRD-PARTY-NOTICES.md, and
+THIRD-PARTY-LICENSES.md.
